@@ -23,12 +23,18 @@ h2{font-size:13px;font-family:Consolas,monospace;font-weight:400;letter-spacing:
 .note strong{color:var(--ink)}
 a{color:var(--ink)}
 footer{margin-top:34px;font-family:Consolas,monospace;font-size:11px;letter-spacing:.14em;color:var(--muted)}
+.film-bar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:20px 0 42px}
+.film-bar .meta{margin:0}
+.contact{display:inline-flex;flex:none;min-height:48px;align-items:center;justify-content:center;gap:18px;padding:12px 23px;background:var(--ink);color:var(--paper);border-radius:999px;font-size:16px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.contact svg{color:var(--moss)}.contact:hover{background:#294734}.contact:focus-visible{outline:3px solid #88541d;outline-offset:4px}
+@media(max-width:760px){.film-bar{flex-direction:column;align-items:stretch;gap:15px;margin:16px 0 32px}.film-bar .meta{gap:4px 14px}.contact{order:-1}header span.r{text-align:right;letter-spacing:.06em}header .m{flex:none}}
 </style></head><body><div class="wrap">
 <header><span class="m"></span>ZULUWORKS<span class="r">UI &amp; PRODUCT MOTION · 2026</span></header>
 <h1>Alder — concept launch film</h1>
 <p class="lede">Twenty seconds of clean interface motion, kinetic typography and tactile sound for a SaaS product that chases overdue invoices. One continuous take, no cuts to stock.</p>
 <video controls playsinline preload="metadata" poster="alder-poster.jpg" src="alder-concept-film.mp4"></video>
-<div class="meta"><span>20 s</span><span>1920×1080 · 30 fps</span><span>UI motion</span><span>Kinetic type</span><span>Sound design</span></div>
+<div class="film-bar"><div class="meta"><span>20 s</span><span>1920×1080 · 30 fps</span><span>UI motion</span><span>Kinetic type</span><span>Sound design</span></div>
+<a class="contact" href="https://lee.zuluworksai.com/" target="_blank" rel="noopener noreferrer" title="Open Lee’s contact card in a new tab">Contact Lee<svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
 <h2>The idea in six beats</h2>
 <div class="beats">
 <div class="beat"><em>00–03 s</em><b>You did the work.</b><p>An invoice list; the “Overdue” chip snaps into place.</p></div>
@@ -38,6 +44,6 @@ footer{margin-top:34px;font-family:Consolas,monospace;font-size:11px;letter-spac
 <div class="beat"><em>12–16 s</em><b>Alder follows up.</b><p>Activity log flips Scheduled → Sent at 09:00.</p></div>
 <div class="beat"><em>16–20 s</em><b>Back to the work.</b><p>The interface clears to the wordmark.</p></div>
 </div>
-<p class="note"><strong>What this is.</strong> A self-initiated concept film: the product, the client and the numbers are fictional, and it was built without a brief or a client. It shows the finish and the pacing I bring to a SaaS launch film — UI animation, type and sound built frame by frame in code (HTML/CSS/JS → 600 frames → H.264), so every element is controllable to the frame. Sample work, not a client result.</p>
+<p class="note"><strong>What this is.</strong> A self-initiated, AI-assisted concept film: the product, the client and the numbers are fictional, and it was built without a brief or a client. It shows the finish and the pacing I bring to a SaaS launch film — UI animation, type and sound built frame by frame in code (HTML/CSS/JS → 600 frames → H.264), so every element is controllable to the frame. Sample work, not a client result.</p>
 <footer>ZULUWORKS · CONCEPT FILM · SOUTH AFRICA</footer>
 </div></body></html>

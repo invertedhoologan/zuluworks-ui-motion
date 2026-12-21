@@ -1,0 +1,61 @@
+WEBVTT
+
+1
+00:00:00.367 --> 00:00:01.595
+Watch the red plane.
+
+2
+00:00:02.200 --> 00:00:04.852
+See how it jumps? That's where the two
+shots meet.
+
+3
+00:00:05.233 --> 00:00:07.743
+Here's how to fix that jump with
+a single frame.
+
+4
+00:00:08.267 --> 00:00:10.375
+First, go to the end of your first clip.
+
+5
+00:00:10.700 --> 00:00:15.026
+Step back until the wings look sharp.
+Export that frame as a still image.
+
+6
+00:00:15.567 --> 00:00:19.955
+Now, in your image-to-video tool, drop
+the still into the start frame slot.
+
+7
+00:00:20.233 --> 00:00:24.505
+That gives the next shot the same starting
+position, right down to the horizon.
+
+8
+00:00:25.033 --> 00:00:27.312
+For the prompt, describe what moves next.
+
+9
+00:00:27.767 --> 00:00:32.091
+The plane flies right. The camera follows
+as a lighthouse comes into view.
+
+10
+00:00:32.733 --> 00:00:36.322
+Once you've generated the second clip,
+line up the matching frames.
+
+11
+00:00:36.767 --> 00:00:41.033
+If the same frame appears twice, trim one
+copy to avoid a tiny pause.
+
+12
+00:00:41.567 --> 00:00:43.769
+Now watch the wings as we cross the cut.
+
+13
+00:00:45.833 --> 00:00:48.052
+Same plane. One continuous flight.

@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Invisible Cut | ZuluWorks Motion</title><meta name="description" content="An illustrated tutorial on joining two AI video clips with a shared frame. Watch the red plane before and after the edit.">
+<style>
+:root{--ink:#121714;--paper:#F5F3EB;--moss:#B9D5A5;--amber:#D99A57;--line:#DDD8C7;--muted:rgba(18,23,20,.62)}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:Inter,'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 24px 72px}
+header{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.2em;font-size:13px}
+header .m{width:18px;height:18px;border-radius:6px;background:var(--ink);position:relative}
+header .m:after{content:"";position:absolute;right:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:var(--amber);border:2px solid var(--paper)}
+header span.r{margin-left:auto;font-family:Consolas,monospace;font-weight:400;letter-spacing:.16em;color:var(--muted);font-size:11px}
+h1{font-size:clamp(34px,5vw,58px);letter-spacing:-.045em;line-height:1.02;margin:42px 0 10px;font-weight:700}
+.lede{font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:640px;margin:0 0 28px}
+video{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--line);background:#fff;box-shadow:0 40px 90px -50px rgba(18,23,20,.45)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-family:Consolas,monospace;font-size:12px;letter-spacing:.08em;color:var(--muted);margin:14px 0 46px}
+h2{font-size:13px;font-family:Consolas,monospace;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+.beats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.beat{background:var(--paper);padding:18px 18px 16px}
+.beat b{display:block;font-size:19px;letter-spacing:-.02em;margin:6px 0 4px}
+.beat em{font-style:normal;font-family:Consolas,monospace;font-size:11px;letter-spacing:.1em;color:var(--muted)}
+.beat p{font-size:14px;color:var(--muted);margin:0}
+.note{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);max-width:760px}
+.note strong{color:var(--ink)}
+a{color:var(--ink)}
+footer{margin-top:34px;font-family:Consolas,monospace;font-size:11px;letter-spacing:.14em;color:var(--muted)}
+.film-bar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:20px 0 42px}
+.film-bar .meta{margin:0}
+.contact{display:inline-flex;flex:none;min-height:48px;align-items:center;justify-content:center;gap:18px;padding:12px 23px;background:var(--ink);color:var(--paper);border-radius:999px;font-size:16px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.contact svg{color:var(--moss)}.contact:hover{background:#294734}.contact:focus-visible{outline:3px solid #88541d;outline-offset:4px}
+@media(max-width:760px){.film-bar{flex-direction:column;align-items:stretch;gap:15px;margin:16px 0 32px}.film-bar .meta{gap:4px 14px}.contact{order:-1}header span.r{text-align:right;letter-spacing:.06em}header .m{flex:none}}
+
+nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 0}
+nav a{display:flex;gap:15px;align-items:center;text-decoration:none;border-radius:14px;border:1px solid #cfcbbb;padding:8px;line-height:1.2;font-size:18px;letter-spacing:-.025em;min-width:0}
+nav a:hover{border-color:var(--ink)}nav a:focus-visible{outline:3px solid #935620;outline-offset:3px}
+nav a[aria-current]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+nav img{width:104px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+nav small{display:block;margin-top:5px;font:13px/1.3 Consolas,monospace;letter-spacing:0;color:#515c55}nav [aria-current] small{color:var(--moss)}
+h1{margin-top:27px}.lede{max-width:840px;margin-bottom:20px}video{aspect-ratio:16/9}.meta{letter-spacing:.04em}
+@media(max-width:760px){.wrap{padding:20px 16px 44px}nav{gap:8px;margin-top:20px}nav a{display:block;font-size:clamp(14px,4vw,17px);padding:6px 6px 9px}nav img{width:100%;display:block;margin:0 0 8px}nav small{font-size:12px}nav b,nav small{padding:0 3px}h1{margin-top:23px;font-size:clamp(29px,7.9vw,40px)}.lede{font-size:16px}header{font-size:12px}video{border-radius:12px}.meta{font-size:11px}.beats{grid-template-columns:1fr}}
+</style><link rel="icon" href="data:,"></head><body><div class="wrap">
+<header><span class="m"></span>ZULUWORKS<span class="r">MOTION PORTFOLIO</span></header>
+<nav aria-label="Motion portfolio">
+<a href="../"><img src="../alder-poster.jpg" alt=""><span><b>Alder</b><small>UI film · 20s</small></span></a>
+<a href="../the-invisible-cut/" aria-current="page"><img src="../the-invisible-cut/poster.jpg" alt=""><span><b>The Invisible Cut</b><small>Tutorial · 50s</small></span></a></nav>
+<h1>The Invisible Cut</h1>
+<p class="lede">Watch the red plane jump, then see how a single shared frame joins two shots into one continuous flight.</p>
+<video aria-label="The Invisible Cut tutorial" playsinline controls preload="metadata" poster="poster.jpg" src="film.mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English"></video>
+<div class="film-bar"><div class="meta"><span>49.5 s</span><span>1920×1080 · 30 fps</span><span>Animation</span><span>AI narration</span><span>English captions</span></div>
+<a class="contact" href="https://lee.zuluworksai.com/" target="_blank" rel="noopener noreferrer" title="Open Lee’s contact card in a new tab">Contact Lee<svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+<h2>Inside the edit</h2>
+<div class="beats">
+<div class="beat"><em>00:02</em><b>Spot the jump</b><p>Compare the wing positions on either side of the cut.</p></div>
+<div class="beat"><em>00:08</em><b>Find the still</b><p>Step back past the blur and save a sharp frame.</p></div>
+<div class="beat"><em>00:16</em><b>Start shot B</b><p>Reuse the still to line up the wings and the horizon.</p></div>
+<div class="beat"><em>00:25</em><b>Direct the camera</b><p>Follow the plane as a lighthouse comes into view.</p></div>
+<div class="beat"><em>00:33</em><b>Check the join</b><p>Remove one copy if the shared frame appears twice.</p></div>
+<div class="beat"><em>00:44</em><b>Watch the wings</b><p>Compare the smooth crossing with the opening jump.</p></div>
+</div>
+<p class="note"><strong>About this sample.</strong> A self-initiated, AI-assisted tutorial with original animation, synthetic narration and custom sound design. The controls illustrate the workflow, not a recording of a specific app.</p>
+<footer>ZULUWORKS · TUTORIAL · SOUTH AFRICA</footer></div></body></html>

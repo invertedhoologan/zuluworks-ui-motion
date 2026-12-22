@@ -1,0 +1,842 @@
+WEBVTT
+
+1
+00:00:00.850 --> 00:00:02.585
+Five minutes before closing time,
+
+2
+00:00:02.585 --> 00:00:06.465
+a plumber sends a bill for two
+visits to the same building.
+
+3
+00:00:06.465 --> 00:00:09.794
+Same address. Same leaking pipe.
+Would you pay for both?
+
+4
+00:00:10.630 --> 00:00:13.396
+The computer found both
+visits on the work order.
+
+5
+00:00:13.396 --> 00:00:18.246
+It read every digit correctly. It took a
+fraction of the time a person would need.
+
+6
+00:00:19.047 --> 00:00:22.663
+Except there's a note on
+the back of the first job card.
+
+7
+00:00:22.663 --> 00:00:26.769
+The second visit was under warranty.
+Somebody needs to turn that card over.
+
+8
+00:00:27.547 --> 00:00:31.539
+That little note is worth a hundred
+and eighty dollars. Remember the amount.
+
+9
+00:00:31.539 --> 00:00:35.739
+We're going to compare it with the
+savings from a whole batch of invoices.
+
+10
+00:00:36.547 --> 00:00:40.429
+When artificial intelligence makes
+a task cheaper, who keeps the change?
+
+11
+00:00:40.429 --> 00:00:45.204
+Let's follow the money through one small
+property office, all the way to payday.
+
+12
+00:00:46.047 --> 00:00:49.138
+The office, the people
+and the prices are invented.
+
+13
+00:00:49.138 --> 00:00:51.184
+The arithmetic is yours to check.
+
+14
+00:00:51.184 --> 00:00:55.348
+You could run the same exercise with
+your own numbers tomorrow morning.
+
+15
+00:00:56.850 --> 00:01:01.284
+Our office manages repairs for landlords.
+Each month it processes a hundred bills.
+
+16
+00:01:01.284 --> 00:01:05.693
+Some are simple, some take a phone
+call, and a few are a mess.
+
+17
+00:01:06.463 --> 00:01:10.853
+Let's agree on what we're buying. Someone
+has to read the bill, check the work
+
+18
+00:01:10.853 --> 00:01:15.039
+order and prepare a decision that another
+person can trace back to the evidence.
+
+19
+00:01:15.880 --> 00:01:19.364
+The clock stops when that record
+is ready for sign off.
+
+20
+00:01:19.364 --> 00:01:22.655
+We're leaving the actual bank
+payment out of both versions.
+
+21
+00:01:22.655 --> 00:01:24.733
+Otherwise we'd be
+comparing different jobs.
+
+22
+00:01:25.547 --> 00:01:28.314
+Say the team averages
+ten minutes per invoice.
+
+23
+00:01:28.314 --> 00:01:30.455
+That includes sorting out awkward ones.
+
+24
+00:01:30.455 --> 00:01:35.147
+Start with the average across the whole
+pile, not the best ten on top.
+
+25
+00:01:35.963 --> 00:01:40.698
+For this example, an hour of staff time
+costs the business twenty four dollars.
+
+26
+00:01:40.698 --> 00:01:44.017
+Divide by sixty and you've
+got forty cents a minute.
+
+27
+00:01:44.797 --> 00:01:48.225
+Ten minutes at forty cents
+gives us four dollars a bill.
+
+28
+00:01:48.225 --> 00:01:52.989
+A hundred bills cost four hundred dollars
+in staff time. That's the number to beat.
+
+29
+00:01:53.797 --> 00:01:58.263
+In time, that's sixteen hours and forty
+minutes. Picture two full working days,
+
+30
+00:01:58.263 --> 00:02:02.287
+and somebody still sitting at a desk
+finishing the last few bills.
+
+31
+00:02:03.850 --> 00:02:06.952
+On Monday we give the team
+a software assistant.
+
+32
+00:02:06.952 --> 00:02:09.847
+Its first assignment is
+a perfectly ordinary repair.
+
+33
+00:02:09.847 --> 00:02:13.215
+A broken latch on the back
+gate at number seven.
+
+34
+00:02:14.047 --> 00:02:16.306
+The assistant reads
+the supplier's invoice.
+
+35
+00:02:16.306 --> 00:02:20.557
+It puts the address, the repair
+and the amount into separate fields.
+
+36
+00:02:20.557 --> 00:02:23.775
+Keep the original beside
+those fields. We'll need it.
+
+37
+00:02:24.547 --> 00:02:28.753
+Next it looks up the work order.
+The number matches, the amount matches,
+
+38
+00:02:28.753 --> 00:02:32.973
+and the caretaker signed for the work.
+Now it can draft a recommendation.
+
+39
+00:02:33.797 --> 00:02:36.895
+Imagine clicking the word
+matched and seeing the exact
+
+40
+00:02:36.895 --> 00:02:40.568
+line on the signed order.
+That little link might save more
+
+41
+00:02:40.568 --> 00:02:43.738
+time than a beautifully written
+paragraph about the repair.
+
+42
+00:02:44.547 --> 00:02:48.385
+That's what we mean by an agent
+here. It can choose a lookup,
+
+43
+00:02:48.385 --> 00:02:52.392
+read the result and decide which draft
+to prepare. It can't release money.
+
+44
+00:02:53.213 --> 00:02:55.223
+What if the signature is missing?
+
+45
+00:02:55.223 --> 00:02:57.960
+It should say exactly
+what's missing, then stop.
+
+46
+00:02:57.960 --> 00:03:02.364
+A second search through the same empty
+folder won't get the gate inspected.
+
+47
+00:03:03.213 --> 00:03:06.726
+On the straightforward bills,
+assume a person now needs three minutes
+
+48
+00:03:06.726 --> 00:03:11.320
+to check the draft and finish the record.
+Keep those three minutes on the bill.
+
+49
+00:03:12.850 --> 00:03:16.848
+Here's our first big assumption.
+Eighty bills take the fast route.
+
+50
+00:03:16.848 --> 00:03:20.935
+Twenty need some detective work.
+We'll call those twenty the exceptions.
+
+51
+00:03:21.713 --> 00:03:25.205
+Each exception takes eighteen
+minutes of staff time in total.
+
+52
+00:03:25.205 --> 00:03:29.697
+That includes the initial look, the call
+to the supplier and any correction.
+
+53
+00:03:29.697 --> 00:03:32.103
+Don't add the first
+three minutes twice.
+
+54
+00:03:32.880 --> 00:03:37.341
+Eighty easy bills at three minutes
+each use two hundred and forty minutes.
+
+55
+00:03:37.341 --> 00:03:41.541
+Twenty awkward bills at eighteen minutes
+each use three hundred and sixty.
+
+56
+00:03:42.380 --> 00:03:44.142
+Look at the small group again.
+
+57
+00:03:44.142 --> 00:03:47.667
+A fifth of the documents use
+more than half the team's time.
+
+58
+00:03:47.667 --> 00:03:51.255
+If you want to improve this system,
+start by opening that folder.
+
+59
+00:03:52.047 --> 00:03:56.192
+At forty cents a minute, the easy
+pile costs ninety six dollars.
+
+60
+00:03:56.192 --> 00:03:59.331
+The difficult pile costs
+a hundred and forty four.
+
+61
+00:03:59.331 --> 00:04:02.884
+Together, staff time comes
+to two hundred and forty dollars.
+
+62
+00:04:03.713 --> 00:04:07.073
+Allow twenty cents in software
+costs for every invoice,
+
+63
+00:04:07.073 --> 00:04:09.629
+even the ones the assistant hands back.
+
+64
+00:04:09.629 --> 00:04:13.778
+That's another twenty dollars.
+It's an assumption, not a vendor quote.
+
+65
+00:04:14.630 --> 00:04:18.219
+Add the software and we're
+at two hundred and sixty dollars.
+
+66
+00:04:18.219 --> 00:04:21.181
+Compare that with four
+hundred for the old process.
+
+67
+00:04:21.181 --> 00:04:23.462
+Both sides end with a reviewed record.
+
+68
+00:04:24.297 --> 00:04:28.416
+There's our saving. A hundred
+and forty dollars per hundred invoices,
+
+69
+00:04:28.416 --> 00:04:32.489
+before setup costs or any new mistakes.
+Now, remember the plumber?
+
+70
+00:04:34.017 --> 00:04:37.199
+The plumber came back because
+the joint still leaked.
+
+71
+00:04:37.199 --> 00:04:40.649
+He fixed it on Tuesday.
+The invoice lists two visits,
+
+72
+00:04:40.649 --> 00:04:44.129
+and the maintenance log
+confirms both. So far, so good.
+
+73
+00:04:44.963 --> 00:04:47.738
+Suppose we only check dates,
+amounts and visits.
+
+74
+00:04:47.738 --> 00:04:50.440
+This bill passes every
+one of those checks.
+
+75
+00:04:50.440 --> 00:04:53.518
+The problem is that we've
+asked the wrong question.
+
+76
+00:04:54.297 --> 00:04:58.919
+Did the second visit happen? Yes. Did
+the landlord owe another call out fee?
+
+77
+00:04:58.919 --> 00:05:02.851
+No. In our story the first repair
+came with a written warranty.
+
+78
+00:05:03.630 --> 00:05:08.341
+So we add a rule. When a job reopens
+for the same fault, show the earlier
+
+79
+00:05:08.341 --> 00:05:12.569
+job card. If the terms are missing,
+hold the draft for someone to check.
+
+80
+00:05:13.380 --> 00:05:17.763
+If the manual process would have caught
+it, and the new one pays it without
+
+81
+00:05:17.763 --> 00:05:22.233
+recovery, the extra loss is a hundred and
+eighty dollars. It wipes out the saving.
+
+82
+00:05:23.047 --> 00:05:27.251
+We'd be forty dollars worse off.
+That's a stress test, not a prediction.
+
+83
+00:05:27.251 --> 00:05:32.348
+If both systems miss the same charge, you
+can't blame the whole loss on the change.
+
+84
+00:05:33.130 --> 00:05:38.285
+And if that new check takes time, put it
+back into the calculation. A control that
+
+85
+00:05:38.285 --> 00:05:41.962
+only exists in the training manual
+won't protect the next payment.
+
+86
+00:05:43.517 --> 00:05:45.856
+Let's put the warranty incident aside.
+
+87
+00:05:45.856 --> 00:05:48.885
+The same office takes
+over an older building.
+
+88
+00:05:48.885 --> 00:05:52.057
+Half the paperwork arrives
+without proper job numbers.
+
+89
+00:05:52.057 --> 00:05:54.397
+Now half the bills need investigation.
+
+90
+00:05:55.213 --> 00:05:58.286
+Fifty easy bills use
+a hundred and fifty minutes.
+
+91
+00:05:58.286 --> 00:06:01.169
+Fifty difficult ones use
+nine hundred. Together that's
+
+92
+00:06:01.169 --> 00:06:05.261
+a thousand and fifty minutes,
+already more than we spent by hand.
+
+93
+00:06:06.047 --> 00:06:09.604
+At the same hourly rate,
+plus the same software charge,
+
+94
+00:06:09.604 --> 00:06:12.859
+the new process costs four
+hundred and forty dollars.
+
+95
+00:06:12.859 --> 00:06:16.159
+For this comparison we've
+held the old average constant.
+
+96
+00:06:16.963 --> 00:06:19.692
+There's a quick way
+to find the tipping point.
+
+97
+00:06:19.692 --> 00:06:24.073
+Every bill that moves from three minutes
+to eighteen adds fifteen minutes of work.
+
+98
+00:06:24.073 --> 00:06:25.621
+That's an extra six dollars.
+
+99
+00:06:26.463 --> 00:06:30.403
+If every bill were easy,
+time and software would cost a hundred
+
+100
+00:06:30.403 --> 00:06:34.468
+and forty dollars. Add forty three
+exceptions at six dollars extra each.
+
+101
+00:06:34.468 --> 00:06:37.109
+We're up to three
+hundred and ninety eight.
+
+102
+00:06:37.880 --> 00:06:41.327
+One more exception takes us
+to four hundred and four.
+
+103
+00:06:41.327 --> 00:06:45.927
+In this particular model the forty fourth
+difficult bill puts us over budget.
+
+104
+00:06:45.927 --> 00:06:48.397
+Change the times
+and that boundary moves.
+
+105
+00:06:49.213 --> 00:06:52.831
+In a real trial, the old
+team might slow down too.
+
+106
+00:06:52.831 --> 00:06:55.353
+Give both methods the same
+difficult documents.
+
+107
+00:06:55.353 --> 00:06:59.581
+Otherwise you might end up measuring
+the building instead of the software.
+
+108
+00:07:01.100 --> 00:07:04.136
+Go back to our original
+batch with twenty exceptions.
+
+109
+00:07:04.136 --> 00:07:07.454
+Staff time fell from a thousand
+minutes to six hundred.
+
+110
+00:07:07.454 --> 00:07:10.081
+That frees up six hours
+and forty minutes.
+
+111
+00:07:10.880 --> 00:07:12.769
+Now look at the bank account.
+
+112
+00:07:12.769 --> 00:07:16.008
+If the team earns a fixed salary,
+payroll hasn't moved.
+
+113
+00:07:16.008 --> 00:07:19.963
+The office paid for the software
+and bought itself some breathing room.
+
+114
+00:07:20.797 --> 00:07:24.489
+Maybe the manager uses that afternoon
+to chase overdue repairs.
+
+115
+00:07:24.489 --> 00:07:27.711
+The tenant gets a working
+gate before the weekend.
+
+116
+00:07:27.711 --> 00:07:31.207
+That's a useful result,
+even if no cash came back.
+
+117
+00:07:32.047 --> 00:07:36.335
+Now imagine an outside service
+handles the bills. It charges six
+
+118
+00:07:36.335 --> 00:07:41.000
+dollars per invoice and can adjust
+its staff costs with the workload.
+
+119
+00:07:41.000 --> 00:07:44.697
+Before automation, it keeps two
+hundred dollars before overhead.
+
+120
+00:07:45.547 --> 00:07:47.213
+At the same selling price,
+
+121
+00:07:47.213 --> 00:07:51.063
+the service now keeps three hundred
+and forty dollars before overhead.
+
+122
+00:07:51.063 --> 00:07:54.827
+Here the owner gets the full benefit,
+assuming quality holds up.
+
+123
+00:07:55.630 --> 00:07:59.357
+What if the landlord negotiates
+fifty cents off each invoice?
+
+124
+00:07:59.357 --> 00:08:02.341
+The service bills five
+hundred and fifty dollars.
+
+125
+00:08:02.341 --> 00:08:05.264
+After costs, it keeps
+two hundred and ninety.
+
+126
+00:08:06.047 --> 00:08:08.018
+The landlord saves fifty dollars.
+
+127
+00:08:08.018 --> 00:08:12.219
+The service keeps ninety more
+than it did before. Same software,
+
+128
+00:08:12.219 --> 00:08:16.500
+same hundred invoices. The contract
+decides how they split the money.
+
+129
+00:08:18.017 --> 00:08:20.492
+There's a bill we've
+kept in the drawer.
+
+130
+00:08:20.492 --> 00:08:24.945
+Someone had to connect the inbox, define
+the fields and check the first drafts.
+
+131
+00:08:24.945 --> 00:08:27.231
+Let's allow three hundred
+dollars for setup.
+
+132
+00:08:28.047 --> 00:08:32.878
+Even if we keep the entire saving in
+cash, the first hundred invoices recover
+
+133
+00:08:32.878 --> 00:08:37.753
+only a hundred and forty dollars. We're
+still a hundred and sixty dollars short.
+
+134
+00:08:38.547 --> 00:08:42.501
+With three identical batches,
+no extra losses and no change in fees,
+
+135
+00:08:42.501 --> 00:08:44.729
+we pass break even in month three.
+
+136
+00:08:44.729 --> 00:08:48.906
+By the end of that month we're
+a hundred and twenty dollars ahead.
+
+137
+00:08:49.713 --> 00:08:51.115
+Remember the price cut?
+
+138
+00:08:51.115 --> 00:08:54.611
+If the service keeps only
+ninety dollars extra per month,
+
+139
+00:08:54.611 --> 00:08:59.480
+it takes a fourth batch to recover setup.
+A discount changes the payback date.
+
+140
+00:09:00.297 --> 00:09:03.982
+Before you make a buying decision,
+add any ongoing support,
+
+141
+00:09:03.982 --> 00:09:08.469
+hosting and training costs we left out.
+Check your supplier's actual terms.
+
+142
+00:09:08.469 --> 00:09:11.369
+A minimum monthly fee
+can change the answer.
+
+143
+00:09:12.933 --> 00:09:17.952
+If this were your office, where would
+you start on Monday? I'd take a batch
+
+144
+00:09:17.952 --> 00:09:21.936
+of completed jobs and make authorised
+copies with sensitive details removed.
+
+145
+00:09:22.713 --> 00:09:25.635
+Resist the temptation
+to pick the cleanest scans.
+
+146
+00:09:25.635 --> 00:09:28.223
+Keep the returns
+and the awkward handwriting.
+
+147
+00:09:28.223 --> 00:09:32.100
+Record how often these cases
+show up in an ordinary month.
+
+148
+00:09:32.880 --> 00:09:36.109
+Keep the known answers hidden
+from the trial operator.
+
+149
+00:09:36.109 --> 00:09:39.323
+Run the new process without
+letting it send anything.
+
+150
+00:09:39.323 --> 00:09:42.075
+Then put the two
+decisions side by side.
+
+151
+00:09:42.880 --> 00:09:45.767
+When the decisions disagree,
+have someone check the source.
+
+152
+00:09:45.767 --> 00:09:47.858
+The old answer might be wrong too.
+
+153
+00:09:47.858 --> 00:09:51.413
+Write down why the final call
+was made, and who made it.
+
+154
+00:09:52.213 --> 00:09:55.185
+Start the clock when
+a person opens the bill.
+
+155
+00:09:55.185 --> 00:09:59.190
+Count the time spent correcting
+a draft, and time on the phone.
+
+156
+00:09:59.190 --> 00:10:02.432
+Track elapsed waiting time
+separately so delays don't disappear.
+
+157
+00:10:03.213 --> 00:10:07.283
+Compare labour costs, software
+charges and the cost of errors
+
+158
+00:10:07.283 --> 00:10:11.977
+that survived review. Keep preventable
+losses separate from money you recovered.
+
+159
+00:10:11.977 --> 00:10:14.392
+Don't count the same mistake twice.
+
+160
+00:10:15.213 --> 00:10:19.807
+Decide in advance what would make you
+stop. For example, a changed bank account
+
+161
+00:10:19.807 --> 00:10:24.387
+that went through without a warning might
+be enough to pause the entire trial.
+
+162
+00:10:25.933 --> 00:10:30.038
+Back at the property office,
+the last invoice is still on the desk.
+
+163
+00:10:30.038 --> 00:10:33.283
+This time the assistant has
+attached the earlier job card,
+
+164
+00:10:33.283 --> 00:10:35.533
+with a question about the second visit.
+
+165
+00:10:36.380 --> 00:10:41.222
+The manager turns the card over, checks
+the signed note and asks for a corrected
+
+166
+00:10:41.222 --> 00:10:45.745
+bill. The plumber sends it through.
+Nobody has to chase a refund next week.
+
+167
+00:10:46.547 --> 00:10:50.569
+The plumber earns a hundred and eighty
+dollars for the original repair.
+
+168
+00:10:50.569 --> 00:10:52.559
+The landlord pays what was agreed.
+
+169
+00:10:52.559 --> 00:10:55.613
+The manager has the paperwork
+to explain the difference.
+
+170
+00:10:56.463 --> 00:11:00.530
+Before you put a price on the time
+a machine saves, decide what you'll
+
+171
+00:11:00.530 --> 00:11:04.357
+do with that time. Then check which
+of those minutes turn into money.
+
+172
+00:11:05.130 --> 00:11:08.863
+And when you test the system, give it
+the invoice with the note on the back.

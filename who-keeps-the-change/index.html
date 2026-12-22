@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who Keeps the Change? | ZuluWorks Motion</title><meta name="description" content="An illustrated video essay about the economics of AI. Follow one plumber’s bill to see who benefits when an office automates its paperwork.">
+<style>
+:root{--ink:#121714;--paper:#F5F3EB;--moss:#B9D5A5;--amber:#D99A57;--line:#DDD8C7;--muted:rgba(18,23,20,.62)}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font-family:Inter,'Segoe UI',system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 24px 72px}
+header{display:flex;align-items:center;gap:12px;font-weight:700;letter-spacing:.2em;font-size:13px}
+header .m{width:18px;height:18px;border-radius:6px;background:var(--ink);position:relative}
+header .m:after{content:"";position:absolute;right:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:var(--amber);border:2px solid var(--paper)}
+header span.r{margin-left:auto;font-family:Consolas,monospace;font-weight:400;letter-spacing:.16em;color:var(--muted);font-size:11px}
+h1{font-size:clamp(34px,5vw,58px);letter-spacing:-.045em;line-height:1.02;margin:42px 0 10px;font-weight:700}
+.lede{font-size:clamp(17px,2vw,21px);color:var(--muted);max-width:640px;margin:0 0 28px}
+video{width:100%;height:auto;display:block;border-radius:18px;border:1px solid var(--line);background:#fff;box-shadow:0 40px 90px -50px rgba(18,23,20,.45)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;font-family:Consolas,monospace;font-size:12px;letter-spacing:.08em;color:var(--muted);margin:14px 0 46px}
+h2{font-size:13px;font-family:Consolas,monospace;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 14px}
+.beats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.beat{background:var(--paper);padding:18px 18px 16px}
+.beat b{display:block;font-size:19px;letter-spacing:-.02em;margin:6px 0 4px}
+.beat em{font-style:normal;font-family:Consolas,monospace;font-size:11px;letter-spacing:.1em;color:var(--muted)}
+.beat p{font-size:14px;color:var(--muted);margin:0}
+.note{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);font-size:13.5px;color:var(--muted);max-width:760px}
+.note strong{color:var(--ink)}
+a{color:var(--ink)}
+footer{margin-top:34px;font-family:Consolas,monospace;font-size:11px;letter-spacing:.14em;color:var(--muted)}
+.film-bar{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:20px 0 42px}
+.film-bar .meta{margin:0}
+.contact{display:inline-flex;flex:none;min-height:48px;align-items:center;justify-content:center;gap:18px;padding:12px 23px;background:var(--ink);color:var(--paper);border-radius:999px;font-size:16px;font-weight:700;letter-spacing:-.02em;text-decoration:none}
+.contact svg{color:var(--moss)}.contact:hover{background:#294734}.contact:focus-visible{outline:3px solid #88541d;outline-offset:4px}
+@media(max-width:760px){.film-bar{flex-direction:column;align-items:stretch;gap:15px;margin:16px 0 32px}.film-bar .meta{gap:4px 14px}.contact{order:-1}header span.r{text-align:right;letter-spacing:.06em}header .m{flex:none}}
+
+nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 0}
+nav a{display:flex;gap:15px;align-items:center;text-decoration:none;border-radius:14px;border:1px solid #cfcbbb;padding:8px;line-height:1.2;font-size:18px;letter-spacing:-.025em;min-width:0}
+nav a:hover{border-color:var(--ink)}nav a:focus-visible{outline:3px solid #935620;outline-offset:3px}
+nav a[aria-current]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+nav img{width:104px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+nav small{display:block;margin-top:5px;font:13px/1.3 Consolas,monospace;letter-spacing:0;color:#515c55}nav [aria-current] small{color:var(--moss)}
+h1{margin-top:27px}.lede{max-width:840px;margin-bottom:20px}video{aspect-ratio:16/9}.meta{letter-spacing:.04em}
+@media(max-width:760px){.wrap{padding:20px 16px 44px}nav{gap:8px;margin-top:20px}nav a{display:block;font-size:clamp(14px,4vw,17px);padding:6px 6px 9px}nav img{width:100%;display:block;margin:0 0 8px}nav small{font-size:12px}nav b,nav small{padding:0 3px}h1{margin-top:23px;font-size:clamp(29px,7.9vw,40px)}.lede{font-size:16px}header{font-size:12px}video{border-radius:12px}.meta{font-size:11px}.beats{grid-template-columns:1fr}}
+
+nav{grid-template-columns:repeat(3,minmax(0,1fr))}nav img{flex:none}nav span{min-width:0}nav b{display:block;text-wrap:balance}
+@media(min-width:761px) and (max-width:970px){nav img{width:74px}nav a{font-size:16px;gap:10px}nav small{font-size:12px}}
+@media(max-width:760px){nav a{display:flex;flex-direction:column;align-items:stretch;gap:0;font-size:clamp(13px,3.6vw,17px)}nav span{display:flex;flex:1;flex-direction:column}nav b{padding:0 1px 5px}nav small{margin-top:auto;font-size:clamp(11px,2.9vw,13px);padding:0 1px}nav img{height:auto}nav{gap:6px}}
+@media(max-width:359px){nav a{padding:4px}nav small{font-size:10px;letter-spacing:-.04em}}
+
+.chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px} .chapters button{cursor:pointer;display:flex;align-items:center;text-align:left;gap:15px;line-height:1.3;font-family:inherit;font-size:16px;font-weight:600;min-height:54px;padding:12px 6px;border:0;border-top:1px solid var(--line);color:var(--ink);background:transparent} .chapters time{font:14px Consolas,monospace;color:#465549} .chapters button:after{content:'▶';margin-left:auto;font-size:11px;color:#49604e} .chapters button:hover,.chapters button:focus-visible{background:#e3e9db} .chapters button:focus-visible{outline:2px solid #294734} .chapters button[aria-current]{background:#dce8d6} video{background:#102f34;scroll-margin-top:16px} @media(max-width:700px){.chapters{grid-template-columns:1fr}}
+.player{position:relative}.start{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;color:var(--paper);background:#102f34ef;border:2px solid var(--paper);width:clamp(54px,7vw,78px);aspect-ratio:1;border-radius:50%;cursor:pointer;box-shadow:0 4px 16px #0003}.start:hover{background:#294734}.start:focus-visible{outline:4px solid #ffbe52;outline-offset:2px}.start[hidden]{display:none}.start svg{width:50%;margin-left:6%}</style><link rel="icon" href="data:,"></head><body><div class="wrap">
+<header><span class="m"></span>ZULUWORKS<span class="r">MOTION PORTFOLIO</span></header>
+<nav aria-label="Motion portfolio">
+<a href="../"><img src="../alder-poster.jpg" alt=""><span><b>Alder</b><small>UI film · 20s</small></span></a>
+<a href="../the-invisible-cut/"><img src="../the-invisible-cut/poster.jpg" alt=""><span><b>The Invisible Cut</b><small>Tutorial · 50s</small></span></a>
+<a href="../who-keeps-the-change/" aria-current="page"><img src="../who-keeps-the-change/poster.jpg" alt=""><span><b>Who Keeps the Change?</b><small>Essay · 11:12</small></span></a>
+</nav>
+<h1>Who Keeps the Change?</h1>
+<p class="lede">Two visits. One leaking pipe. Should the plumber be paid twice? Follow one invoice to see who pockets the savings when AI takes over the paperwork.</p>
+<div class="player"><video aria-label="Who Keeps the Change? An illustrated video essay" controls playsinline preload="metadata" poster="poster.jpg" src="film.mp4"><track kind="captions" src="captions.vtt" srclang="en" label="English"></video><button class="start" type="button" hidden aria-label="Play Who Keeps the Change?"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2L22 12L4 22Z" fill="currentColor"/></svg></button></div>
+<div class="film-bar"><div class="meta"><span>11:12</span><span>Full HD</span><span>Video essay</span><span>AI narration</span><span>English captions</span></div>
+<a class="contact" href="https://lee.zuluworksai.com/" target="_blank" rel="noopener noreferrer" title="Open Lee’s contact card in a new tab">Contact Lee<svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg></a></div>
+<h2>Jump to a chapter</h2>
+<div class="chapters"><button type="button" data-at="0.000"><time datetime="PT0.000S">00:00</time>The missing money</button>
+<button type="button" data-at="56.000"><time datetime="PT56.000S">00:56</time>The old way</button>
+<button type="button" data-at="123.000"><time datetime="PT123.000S">02:03</time>What the agent does</button>
+<button type="button" data-at="192.000"><time datetime="PT192.000S">03:12</time>The slow lane</button>
+<button type="button" data-at="273.167"><time datetime="PT273.167S">04:33</time>The warranty test</button>
+<button type="button" data-at="342.667"><time datetime="PT342.667S">05:42</time>When the numbers flip</button>
+<button type="button" data-at="420.250"><time datetime="PT420.250S">07:00</time>Who gets paid?</button>
+<button type="button" data-at="497.167"><time datetime="PT497.167S">08:17</time>The first month</button>
+<button type="button" data-at="552.083"><time datetime="PT552.083S">09:12</time>Run a small trial</button>
+<button type="button" data-at="625.083"><time datetime="PT625.083S">10:25</time>The last invoice</button></div>
+<p class="note"><strong>About this film.</strong> An original ZuluWorks production with hand-built motion graphics, AI narration and custom sound design. The property office and its figures are fictional. All amounts are in US dollars.</p>
+<footer>ZULUWORKS · VIDEO ESSAY · SOUTH AFRICA</footer></div>
+<script>
+const film=document.querySelector('video'), jumps=[...document.querySelectorAll('[data-at]')];
+const start=document.querySelector('.start');start.hidden=!film.paused;
+start.onclick=()=>film.play().catch(()=>{start.hidden=true;film.focus()});
+film.addEventListener('play',()=>start.hidden=true);
+film.addEventListener('ended',()=>start.hidden=false);
+for(const jump of jumps) jump.onclick=()=>{
+ const seek=()=>{film.currentTime=Number(jump.dataset.at)};
+ if(film.readyState)seek();else film.addEventListener('loadedmetadata',seek,{once:true});
+ film.scrollIntoView({block:'center'});film.play().catch(()=>film.focus());
+};
+film.addEventListener('timeupdate',()=>{const index=jumps.filter(el=>Number(el.dataset.at)<=film.currentTime).length-1;
+ jumps.forEach((el,i)=>{if(i===index)el.setAttribute('aria-current','true');else el.removeAttribute('aria-current')});});
+</script></body></html>
